@@ -1,0 +1,3 @@
+/data/data/com.termux/files/home/APK_TOOLKIT/output/redfox/extracted/classes.dex
+/data/data/com.termux/files/home/APK_TOOLKIT/output/redfox/extracted/assets/redfox-pkg-companion.dex
+/data/data/com.termux/files/home/APK_TOOLKIT/output/redfox/extracted/assets/redfox.dex

@@ -1,0 +1,27 @@
+.class public final Lbc1;
+.super Ljava/lang/Object;
+.source "r8-map-id-a3450b15347f682de6b8927c2bcc09fcb4e4dcb2384bd5152777d764dfd2d0e6"
+
+# interfaces
+.implements Lxa0;
+
+
+# virtual methods
+.method public final c(Lby0;)V
+    .locals 0
+
+    .line 1
+    sget-object p0, Lhn1;->K:Lhn1;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x3
+
+    .line 4
+    invoke-virtual {p0, p1}, Lhn1;->e(I)Z
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method

@@ -1,0 +1,3 @@
+/data/data/com.termux/files/home/APK_TOOLKIT/output/redfox/extracted/lib/arm64-v8a/libandroidx.graphics.path.so
+/data/data/com.termux/files/home/APK_TOOLKIT/output/redfox/extracted/lib/arm64-v8a/libantergosJni.so
+/data/data/com.termux/files/home/APK_TOOLKIT/output/redfox/extracted/lib/arm64-v8a/libdatastore_shared_counter.so

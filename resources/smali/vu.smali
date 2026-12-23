@@ -1,0 +1,101 @@
+.class public final Lvu;
+.super Ljava/lang/Object;
+.source "r8-map-id-a3450b15347f682de6b8927c2bcc09fcb4e4dcb2384bd5152777d764dfd2d0e6"
+
+
+# instance fields
+.field public a:I
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    iget p0, p0, Lvu;->a:I
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Lvu;
+
+    .line 4
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    goto :goto_0
+
+    .line 8
+    :cond_0
+    check-cast p1, Lvu;
+
+    .line 9
+    .line 10
+    iget p1, p1, Lvu;->a:I
+
+    .line 11
+    .line 12
+    if-eq p0, p1, :cond_1
+
+    .line 13
+    .line 14
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 15
+    return p0
+
+    .line 16
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 17
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lvu;->a:I
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget p0, p0, Lvu;->a:I
+
+    .line 2
+    .line 3
+    const-string v0, "AutoClearFocusBehavior(value="
+
+    .line 4
+    .line 5
+    const-string v1, ")"
+
+    .line 6
+    .line 7
+    invoke-static {p0, v0, v1}, Lrv0;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
